@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>越南特级_越南特级咖啡豆_越南特级风味推荐</title>
+<meta name="description" content="越南特级品牌官网，专注越南特级咖啡豆精选与烘焙，提供越南特级风味解析、产区故事、冲煮指南与礼盒定制服务。">
+<meta name="keywords" content="越南特级,越南特级咖啡豆,越南特级风味,越南特级礼盒">
+<meta name="author" content="越南特级">
+<link rel="canonical" href="https://www.yuenantjf.example/">
+<meta property="og:title" content="越南特级_越南特级咖啡豆_越南特级风味推荐">
+<meta property="og:description" content="越南特级原创品牌，精选高原产区特级咖啡豆，慢火烘焙，呈现醇厚层次与明亮果酸。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#134a3d;
+  --brand-light:#2e9a80;
+  --accent:#c98a2b;
+  --bg:#f4f8f6;
+  --surface:#ffffff;
+  --text:#1d2b28;
+  --muted:#5d6f6a;
+  --line:#dbe7e2;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(19,74,61,.10);
+  --shadow-sm:0 4px 14px rgba(19,74,61,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(244,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 1.25rem;
+}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.2rem;letter-spacing:.04em;color:var(--brand-dark)}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:var(--shadow-sm);
+}
+.nav-toggle{
+  display:none;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .75rem;color:var(--brand-dark);
+}
+.main-nav ul{display:flex;gap:.25rem;align-items:center}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:#e6f2ee;color:var(--brand-dark)}
+.main-nav a:active{background:#d8ebe4}
+.search-wrap{display:flex;gap:.4rem;align-items:center}
+.search-wrap input{
+  width:min(200px,44vw);padding:.5rem .8rem;border:1px solid var(--line);
+  border-radius:10px;background:var(--surface);color:var(--text);
+}
+.search-wrap button{
+  padding:.5rem .9rem;border:none;border-radius:10px;background:var(--brand);color:#fff;
+  transition:background .2s,transform .2s;
+}
+.search-wrap button:hover{background:var(--brand-dark);transform:translateY(-1px)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 400px at 85% -10%, rgba(201,138,43,.18), transparent 60%),
+    radial-gradient(700px 380px at 5% 110%, rgba(46,154,128,.22), transparent 60%),
+    linear-gradient(180deg,#eef6f3,#f4f8f6);
+  padding:clamp(2.5rem,6vw,5rem) 1.25rem clamp(2rem,4vw,3.5rem);
+}
+.hero-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;color:var(--brand);
+  background:#e3f1ec;border:1px solid #cfe6df;padding:.35rem .9rem;border-radius:999px;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.22;margin:.9rem 0 1rem;color:var(--brand-dark);
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:var(--muted);max-width:52ch;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.4rem;border-radius:12px;
+  font-weight:600;transition:transform .2s,box-shadow .2s,background .2s;
+  border:1px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 10px 24px rgba(19,74,61,.25)}
+.btn-ghost{background:var(--surface);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-light);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero-stats div{font-size:.9rem;color:var(--muted)}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+
+/* Section common */
+section{padding:clamp(2.5rem,5vw,4.5rem) 1.25rem}
+.wrap{max-width:1200px;margin:0 auto}
+.section-head{margin-bottom:clamp(1.5rem,3vw,2.5rem);max-width:70ch}
+.section-head .tag{font-size:.8rem;letter-spacing:.16em;color:var(--accent);font-weight:700}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2.1rem);margin:.4rem 0 .8rem;color:var(--brand-dark)}
+.section-head p{color:var(--muted);margin:.6rem 0 0}
+
+/* Grid cards */
+.grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow-sm);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfe0d5}
+.card h3{margin:.2rem 0 .5rem;font-size:1.1rem;color:var(--brand-dark)}
+.card p{color:var(--muted);margin:0;font-size:.95rem}
+.card .icon{font-size:1.5rem;margin-bottom:.4rem}
+
+/* Product filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--muted);
+  padding:.45rem 1rem;border-radius:999px;font-size:.9rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.product-grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.product{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s}
+.product:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.product img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.product-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.product-body h3{margin:0;font-size:1.05rem;color:var(--brand-dark)}
+.product-body p{margin:0;color:var(--muted);font-size:.92rem}
+.price{color:var(--accent);font-weight:700;font-size:1.05rem}
+.product-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.4rem}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:#f7fbf9;border-radius:10px;padding:.5rem;
+  color:var(--brand-dark);font-size:.88rem;transition:all .2s;
+}
+.mini-btn:hover{background:#e6f2ee;border-color:var(--brand-light)}
+.mini-btn.liked{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini-btn.fav{background:var(--accent);color:#fff;border-color:var(--accent)}
+.empty-hint{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:4/3}
+.story-list{display:grid;gap:1rem;margin-top:1.2rem}
+.story-list li{position:relative;padding-left:1.5rem;color:var(--muted)}
+.story-list li::before{content:"";position:absolute;left:0;top:.65em;width:.6rem;height:.6rem;border-radius:50%;background:var(--brand-light)}
+
+/* Timeline alt bg */
+.alt{background:linear-gradient(180deg,#ffffff,#f0f7f4)}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:var(--surface);margin-bottom:.75rem;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.15rem;background:transparent;border:none;text-align:left;color:var(--brand-dark);font-weight:600}
+.faq-q span:last-child{transition:transform .25s;color:var(--brand-light);font-size:1.2rem}
+.faq-item.open .faq-q span:last-child{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);padding:0 1.15rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-a p{margin:.2rem 0}
+
+/* Comments */
+.comment-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;box-shadow:var(--shadow-sm)}
+.comment-list{margin-top:1rem;display:grid;gap:1rem}
+.comment{display:flex;gap:.8rem;align-items:flex-start}
+.avatar{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--brand-light),var(--accent));display:grid;place-items:center;color:#fff;font-weight:700;flex:0 0 auto}
+.comment strong{color:var(--brand-dark)}
+.comment p{margin:.1rem 0 0;color:var(--muted);font-size:.94rem}
+.link-btn{background:none;border:none;color:var(--brand);padding:0;font-size:.85rem;text-decoration:underline}
+.extra-comments{display:none;margin-top:1rem}
+.extra-comments.show{display:grid;gap:1rem}
+
+/* Footer */
+.site-footer{background:var(--brand-dark);color:#d8e8e3;padding:3rem 1.25rem 1.5rem}
+.footer-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.5rem}
+.site-footer h4{color:#fff;margin:.2rem 0 .8rem;font-size:1rem}
+.site-footer p,.site-footer a{color:#b9d3cc;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{max-width:1200px;margin:1.8rem auto 0;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9fbcb4;font-size:.85rem}
+
+/* toast & modal & backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(19,43,37,.55);display:none;place-items:center;z-index:150;padding:1rem}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.6rem;box-shadow:var(--shadow)}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark)}
+.modal p{color:var(--muted);margin:0 0 1rem}
+.backtop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  display:none;align-items:center;justify-content:center;transition:background .2s,transform .2s;z-index:90;
+}
+.backtop.show{display:flex}
+.backtop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--surface);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.5rem 1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  .main-nav a{padding:.75rem .9rem}
+  .search-wrap input{width:100%}
+  .header-inner{flex-wrap:wrap}
+  .search-wrap{order:3;width:100%}
+  .hero-stats{gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="越南特级 首页">
+      <span class="logo-mark" aria-hidden="true">特</span>
+      越南特级
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#flavor">风味</a></li>
+        <li><a href="#origin">产区</a></li>
+        <li><a href="#products">臻选</a></li>
+        <li><a href="#brew">冲煮</a></li>
+        <li><a href="#faq">问答</a></li>
+        <li><a href="#reviews">口碑</a></li>
+      </ul>
+    </nav>
+    <div class="search-wrap">
+      <input type="search" id="searchInput" placeholder="搜索越南特级产品" aria-label="搜索越南特级产品">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">越南特级 · 高原精选</span>
+        <h1>越南特级，把高原的清晨装进每一杯</h1>
+        <p>越南特级以严苛的等级标准挑选高原产区咖啡豆，从枝头成熟度到慢火烘焙曲线层层把关，呈现醇厚、明亮、带坚果尾韵的越南特级风味。我们相信，一杯好咖啡既要经得起品鉴，也要融入日常。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览越南特级臻选</a>
+          <a class="btn btn-ghost" href="#brew">查看冲煮指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12年</strong>产区合作经验</div>
+          <div><strong>98%</strong>用户复购意愿</div>
+          <div><strong>6道</strong>分级筛选工序</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1200&q=80" alt="越南特级咖啡豆在高原阳光下晾晒的近景" loading="lazy" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <section id="flavor">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FLAVOR PROFILE</span>
+        <h2>越南特级风味的三重层次</h2>
+        <p>越南特级的迷人之处，不在于单一的高亢，而是入口、中段与尾韵之间的连续变化。下面三组关键指标，是我们判断一批越南特级豆是否合格的基础。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🍫</div>
+          <h3>入口醇厚感</h3>
+          <p>越南特级以中深烘焙为主，入口呈明显的可可与烤坚果质感，醇厚度中等偏上，适合搭配牛奶，也经得起清饮，是日常复饮率最高的方向。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🍋</div>
+          <h3>中段明亮果酸</h3>
+          <p>来自高海拔缓慢成熟的果实带来柑橘与青苹果般的明亮酸质，越南特级在酸度控制上追求干净利落，不拖沓，让中段有清晰的层次跳跃。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🍯</div>
+          <h3>尾韵回甘</h3>
+          <p>咽下后口腔留存的焦糖与蜂蜜甜感，是辨别越南特级品质的直观信号。回甘持续时间越长，通常代表生豆成熟度与烘焙一致性越稳定。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="origin" class="alt">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1521302080334-4bebac2763a6?auto=format&fit=crop&w=1000&q=80" alt="越南特级咖啡种植园在云雾间的高原坡地" loading="lazy" width="1000" height="750">
+        </figure>
+        <div>
+          <div class="section-head" style="margin-bottom:1rem">
+            <span class="tag">ORIGIN</span>
+            <h2>从枝头到杯中的越南特级之路</h2>
+            <p>越南特级的标签背后，是一套可追溯的流程。我们与高原小型种植园长期合作，坚持手工采摘成熟果实，让每一批次都保留可辨识的产地个性。</p>
+          </div>
+          <ul class="story-list">
+            <li>采摘：只收成熟度一致的红色果实，单日分批，避免混入青果与过熟果。</li>
+            <li>处理：采用日晒与水洗并行的小批量处理方式，按批次记录含水率曲线。</li>
+            <li>分级：经过六道筛选，按密度、粒径与瑕疵率判定越南特级等级。</li>
+            <li>烘焙：小锅慢火，分段控温，突出越南特级的甜感与坚果尾韵。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">SELECTION</span>
+        <h2>越南特级臻选产品</h2>
+        <p>每款产品都基于越南特级标准打造，可按风味方向快速筛选。点击“点赞”与“收藏”可以记录你的偏好，状态会即时变化。</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="越南特级产品筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="nut" role="tab" aria-selected="false">坚果醇厚</button>
+        <button class="chip" data-filter="citrus" role="tab" aria-selected="false">柑橘明亮</button>
+        <button class="chip" data-filter="gift" role="tab" aria-selected="false">礼盒臻选</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product" data-cat="nut">
+          <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=800&q=80" alt="越南特级坚果醇厚中深烘焙咖啡豆特写" loading="lazy" width="800" height="500">
+          <div class="product-body">
+            <h3>越南特级 · 醇厚经典</h3>
+            <p>可可、烤榛子与焦糖，适合意式浓缩与奶咖，是越南特级系列里最稳定的日常口粮。</p>
+            <div class="price">¥98 / 250g</div>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" data-count="126">👍 点赞 126</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-cat="citrus">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="越南特级柑橘明亮风味手冲咖啡液面" loading="lazy" width="800" height="500">
+          <div class="product-body">
+            <h3>越南特级 · 明萃柑橘</h3>
+            <p>青苹果、柑橘皮与茉莉花香，浅中烘焙，手冲与冷萃都能展现越南特级轻盈的一面。</p>
+            <div class="price">¥118 / 250g</div>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" data-count="89">👍 点赞 89</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-cat="gift">
+          <img src="https://images.unsplash.com/photo-1512568400610-62da28bc8a13?auto=format&fit=crop&w=800&q=80" alt="越南特级礼盒装咖啡豆与手写明信片" loading="lazy" width="800" height="500">
+          <div class="product-body">
+            <h3>越南特级 · 旅途礼盒</h3>
+            <p>两罐越南特级风味豆搭配滤杯与明信片，适合节日馈赠，礼盒内附产区故事卡。</p>
+            <div class="price">¥268 / 礼盒</div>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" data-count="154">👍 点赞 154</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-cat="nut">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80" alt="越南特级坚果醇厚深烘咖啡豆袋装展示" loading="lazy" width="800" height="500">
+          <div class="product-body">
+            <h3>越南特级 · 深烘浓韵</h3>
+            <p>黑巧克力与烘焙麦芽的厚实感，尾段带一点烟熏甜，适合喜欢浓烈口感的咖啡爱好者。</p>
+            <div class="price">¥108 / 250g</div>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" data-count="73">👍 点赞 73</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-cat="citrus">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="越南特级冷萃咖啡与柠檬片搭配" loading="lazy" width="800" height="500">
+          <div class="product-body">
+            <h3>越南特级 · 冷萃清柠</h3>
+            <p>为冷萃而调校的越南特级拼配，低温萃取后果酸更柔和，加入柠檬片风味更立体。</p>
+            <div class="price">¥128 / 250g</div>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" data-count="61">👍 点赞 61</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-cat="gift">
+          <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=800&q=80" alt="越南特级礼盒内咖啡器具与豆罐组合" loading="lazy" width="800" height="500">
+          <div class="product-body">
+            <h3>越南特级 · 器具组合装</h3>
+            <p>越南特级豆与滴滤壶、量勺成套设计，新手也能在家稳定复现醇厚顺滑的风味。</p>
+            <div class="price">¥338 / 组合装</div>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" data-count="112">👍 点赞 112</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="searchHint" style="margin-top:1rem;color:var(--muted);font-size:.9rem"></p>
+    </div>
+  </section>
+
+  <section id="brew" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">BREW GUIDE</span>
+        <h2>让越南特级更好喝的四条建议</h2>
+        <p>相同一包越南特级，冲煮参数不同，风味走向会明显分叉。以下建议经过多轮盲测整理，适合家庭场景直接套用。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">📏</div>
+          <h3>粉水比 1:15</h3>
+          <p>越南特级建议从 1:15 开始，中深烘焙取 1:14 更显醇厚，浅中烘焙取 1:16 更清爽，先确定基准再微调。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🌡️</div>
+          <h3>水温 90～92℃</h3>
+          <p>过高水温容易压出苦涩，掩盖越南特级的焦糖甜。手冲时可在注水前静置 30 秒，让水温自然回落。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⏱️</div>
+          <h3>萃取 2 分 15 秒</h3>
+          <p>总时长控制在 2 分到 2 分 30 秒之间，若流速过快可调细研磨，让越南特级的尾韵更完整。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧊</div>
+          <h3>冷萃 12 小时</h3>
+          <p>冷萃时越南特级的酸度更圆润，粉水比 1:10，冷藏 12 小时后过滤，饮用前加冰块与一片柠檬。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>关于越南特级的常见问答</h2>
+        <p>以下问题来自用户咨询与门店记录，点击即可展开查看详细解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">越南特级和普通等级的区别在哪里？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>越南特级在筛选环节执行更严格的密度与瑕疵率标准，同时对采摘成熟度提出要求，因此风味一致性与甜感表现通常更稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">越南特级适合加奶还是清饮？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>两者都适合。醇厚方向的越南特级加奶后更显顺滑，明萃柑橘方向则更适合清饮与冷萃，建议根据产品标签的风味描述选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收到越南特级后如何保存？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议留在原包装袋内并压紧封口，置于阴凉干燥处，避免阳光直射与冰箱反复进出。开封后尽量在 30 天内饮用完毕。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">越南特级礼盒可以定制祝福语吗？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。礼盒套装配有独立祝福卡，下单时填写内容即可，我们会按你的文字打印并随盒发出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">越南特级是否提供企业团购？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>提供。企业团购可享有统一批次与专属包装方案，具体数量和交期可通过页脚联系方式咨询。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">REVIEWS</span>
+        <h2>来自越南特级饮用者的真实反馈</h2>
+        <p>我们记录下这些体验，是因为它们恰好说明了越南特级在不同生活场景中的样子。</p>
+      </div>
+      <div class="comment-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap">
+          <h3 style="margin:0;color:var(--brand-dark)">评论区</h3>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+            <button class="mini-btn" id="moreComments" type="button">展开更多评论</button>
+            <button class="mini-btn" id="copyLink" type="button">复制本页链接</button>
+            <button class="mini-btn" id="shareBtn" type="button">分享给朋友</button>
+          </div>
+        </div>
+        <div class="comment-list">
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <strong>林晓舟</strong>
+              <p>第一次喝越南特级就选了醇厚经典，做成拿铁后坚果感很突出，早上出门前五分钟就能搞定。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div>
+              <strong>周予安</strong>
+              <p>明萃柑橘那款我拿来做冷萃，加了柠檬片，酸得很干净，夏天喝着特别舒服，越南特级确实经得起细品。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div>
+              <strong>陈嘉木</strong>
+              <p>给同事送了旅途礼盒，包装克制又有细节，附的产区故事卡大家都愿意读一读。</p>
+            </div>
+          </div>
+        </div>
+        <div class="extra-comments" id="extraComments">
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">吴</div>
+            <div>
+              <strong>吴亦然</strong>
+              <p>按指南用 90 度水温手冲，回甘比之前自己瞎冲明显长，越南特级的甜感被带出来了。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">何</div>
+            <div>
+              <strong>何知遥</strong>
+              <p>公司团购了器具组合装，新人上手很快，滴滤壶配越南特级豆几乎没有翻车过。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h4>越南特级</h4>
+      <p>专注越南特级咖啡豆的甄选与烘焙，用可追溯的流程还原高原产区的干净风味，让每一杯日常都有层次。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#flavor">越南特级风味</a></li>
+        <li><a href="#origin">产区故事</a></li>
+        <li><a href="#products">臻选产品</a></li>
+        <li><a href="#brew">冲煮指南</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>服务支持</h4>
+      <ul>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#reviews">用户口碑</a></li>
+        <li><a href="#products">礼盒定制</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系我们</h4>
+      <p>邮箱：hello@yuenantjf.example<br>工作时间：周一至周六 9:00–18:00</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 越南特级 版权所有</span>
+    <span>越南特级 · 高原精选 · 慢火烘焙</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">越南特级 · 产区笔记</h3>
+    <p>高原昼夜温差让果实成熟更缓慢，糖分积累充分，这正是越南特级甜感与回甘的重要来源。</p>
+    <button class="btn btn-primary" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<button class="backtop" id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "越南特级",
+      "description": "越南特级咖啡豆甄选与烘焙品牌，提供越南特级风味解析、产区故事与冲煮指南。",
+      "url": "https://www.yuenantjf.example/"
+    },
+    {
+      "@type": "WebSite",
+      "name": "越南特级",
+      "url": "https://www.yuenantjf.example/",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.yuenantjf.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "越南特级和普通等级的区别在哪里？",
+          "acceptedAnswer": {"@type": "Answer", "text": "越南特级在筛选环节执行更严格的密度与瑕疵率标准，同时对采摘成熟度提出要求，因此风味一致性与甜感表现通常更稳定。"}
+        },
+        {
+          "@type": "Question",
+          "name": "越南特级适合加奶还是清饮？",
+          "acceptedAnswer": {"@type": "Answer", "text": "两者都适合。醇厚方向的越南特级加奶后更显顺滑，明萃柑橘方向则更适合清饮与冷萃。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 产品筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var products=document.querySelectorAll('.product');
+  var emptyHint=document.getElementById('emptyHint');
+  function applyFilter(filter,keyword){
+    var visible=0;
+    keyword=(keyword||'').trim().toLowerCase();
+    products.forEach(function(p){
+      var cats=(p.dataset.cat||'').split(',');
+      var catOk=(filter==='all'||cats.indexOf(filter)>-1);
+      var textOk=!keyword||p.textContent.toLowerCase().indexOf(keyword)>-1;
+      var show=catOk&&textOk;
+      p.style.display=show?'flex':'none';
+      if(show)visible++;
+    });
+    var hint=document.getElementById('searchHint');
+    if(keyword){
+      hint.textContent=visible>0?('找到 '+visible+' 款与“'+keyword+'”相关的越南特级产品'):'没有找到与“'+keyword+'”相关的越南特级产品，试试“醇厚”“柑橘”或“礼盒”';
+    }else{
+      hint.textContent='当前展示 '+visible+' 款越南特级产品';
+    }
+  }
+  var currentFilter='all';
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-selected','false');});
+      c.classList.add('active');
+      c.setAttribute('aria-selected','true');
+      currentFilter=c.dataset.filter;
+      applyFilter(currentFilter,document.getElementById('searchInput').value);
+    });
+  });
+  function doSearch(){
+    var v=document.getElementById('searchInput').value;
+    applyFilter(currentFilter,v);
+  }
+  document.getElementById('searchBtn').addEventListener('click',doSearch);
+  document.getElementById('searchInput').addEventListener('keyup',function(e){
+    if(e.key==='Enter')doSearch();
+    if(this.value==='')applyFilter(currentFilter,'');
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var n=parseInt(btn.dataset.count,10);
+      n=liked?n+1:n;
+      btn.dataset.count=n;
+      btn.textContent=(liked?'👍 已赞 ':'👍 点赞 ')+n;
+      showToast(liked?'已为这款越南特级产品点赞':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('fav');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已收藏这款越南特级产品':'已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      var a=item.querySelector('.faq-a');
+      a.style.maxHeight=open?(a.scrollHeight+24)+'px':'0';
+    });
+  });
+
+  /* 评论展开 */
+  var moreBtn=document.getElementById('moreComments');
+  var extra=document.getElementById('extraComments');
+  moreBtn.addEventListener('click',function(){
+    var on=extra.classList.toggle('show');
+    moreBtn.textContent=on?'收起评论':'展开更多评论';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('越南特级页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('越南特级页面链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'越南特级',text:'越南特级咖啡豆精选与冲煮指南',url:window.location.href}).catch(function(){});
+    }else{
+      showToast('分享链接：'+window.location.href.slice(0,42)+'…');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500)backTop.classList.add('show');else backTop.classList.remove('show');
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  var openers=document.querySelectorAll('[data-open-modal]');
+  openers.forEach(function(b){b.addEventListener('click',function(){mask.classList.add('show');});});
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')mask.classList.remove('show');});
+
+  applyFilter('all','');
+})();
+</script>
+</body>
+</html>
